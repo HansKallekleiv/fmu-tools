@@ -36,7 +36,8 @@ REQUIREMENTS = parse_requirements("requirements.txt")
 
 SETUP_REQUIREMENTS = [
     "pytest-runner",
-    "setuptools>=28",
+    "xtgeo@git+https://github.com/sigurdp/xtgeo/@sigurdp/vtk-esg",
+    "setuptools",
     "setuptools_scm",
 ]
 

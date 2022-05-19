@@ -36,7 +36,7 @@ REQUIREMENTS = parse_requirements("requirements.txt")
 
 SETUP_REQUIREMENTS = [
     "pytest-runner",
-    "xtgeo@git+https://github.com/sigurdp/xtgeo@65258009e98183723a14d2d35a9e74edc6b5f87c,
+    "xtgeo@git+https://github.com/sigurdp/xtgeo@65258009e98183723a14d2d35a9e74edc6b5f87c",
     "setuptools",
     "setuptools_scm",
 ]
